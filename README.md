@@ -35,3 +35,7 @@ Both should print the hash in the table above.
 The ledgers themselves are not published; they can be checked on request.
 Only counts and hashes appear here. Nothing in this repository shows how
 Fox is built.
+
+
+Youtube Link To Video:
+Video: https://youtu.be/feZhognQIPQ
